@@ -589,7 +589,7 @@ a:focus-visible,
   position: absolute;
   top: 0;
   left: 0;
-  backdrop-filter: blur(3px);
+  /*backdrop-filter: blur(3px);*/
   pointer-events: none;
 }
 
